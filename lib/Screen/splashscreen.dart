@@ -14,7 +14,6 @@ class _SplashscreenState extends State<Splashscreen> {
     super.initState();
     splashTimer();
   }
-
   
   void splashTimer() async {
     await Future.delayed(const Duration(seconds: 3));
