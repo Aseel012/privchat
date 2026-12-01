@@ -78,7 +78,7 @@ class _ChatscreenState extends State<Chatscreen> {
       duration: Duration(seconds: isError ? 5 : 2),
     ));
   }
-
+  
   @override
   void dispose() {
     _joinController.dispose();
@@ -188,6 +188,7 @@ class _ChatscreenState extends State<Chatscreen> {
                 ),
               ],
             ),
+            
 
             const SizedBox(height: 40),
             const Row(children: [
