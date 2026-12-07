@@ -19,6 +19,7 @@ class UserSettings {
     required this.lastConnectedSummary,
   });
 
+  
   UserSettings copyWith({
     String? name,
     bool? blockScreenshots,
