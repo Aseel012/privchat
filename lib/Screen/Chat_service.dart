@@ -8,8 +8,6 @@ class ChatService {
 
   IO.Socket? _socket;
 
-  // ✅ PRODUCTION:
-  // Deployed Render socket server
   static const String serverUrl = 'https://privchat-q0lc.onrender.com';
 
   bool get isConnected => _socket?.connected ?? false;
