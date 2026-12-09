@@ -1,8 +1,6 @@
 import 'dart:async';
 import 'package:socket_io_client/socket_io_client.dart' as IO;
 
-/// Singleton — one socket for the entire app lifetime.
-/// The socket is NEVER killed when navigating between screens.
 class ChatService {
   ChatService._internal();
   static final ChatService instance = ChatService._internal();
