@@ -22,8 +22,6 @@ class ChatService {
       serverUrl,
       IO.OptionBuilder()
           .setTransports(['websocket', 'polling'])
-          // Render free instances can be cold and slow to wake;
-          // allow more time and retries to avoid spurious failures.
           .disableAutoConnect()
           .setTimeout(20000)
           .setReconnectionAttempts(10)
