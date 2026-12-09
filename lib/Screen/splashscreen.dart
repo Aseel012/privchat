@@ -23,7 +23,6 @@ class _SplashscreenState extends State<Splashscreen> {
       MaterialPageRoute(builder: (context) => const Homescreen()),
     );
   }
-
   
   @override
   Widget build(BuildContext context) {
